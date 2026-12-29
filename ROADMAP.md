@@ -18,7 +18,7 @@ Bu görevler prototip, oyun dosyası veya ses modeli gerektirmiyor.
 
 ## 2 · İlk paylaşılabilir araç
 
-- Bakım ekibi lisans, katkı koşulları ve dağıtım kapsamını belirler.
+- Lisanslar belli, metinler CC BY 4.0 ve kod MIT. Bakım ekibi dağıtım kapsamını belirler.
 - Ses denetimi, oyuna ve üretim modeline bağımlı koddan ayrılır. Özgün yapay sinyallerle çalışan örnek ve testler eklenir.
 - Yeni bir katılımcı temiz bir klasörde, kişisel oyun dosyaları olmadan örnek testi çalıştırıp aynı sonucu alır.
 - Daha sonra kullanıcının kendi dosyalarıyla çevrimdışı çalışan bir araç değerlendirilir. Özgün dosyalar korunur, çıktı ayrı klasöre yazılır ve geri dönüş sınanır.

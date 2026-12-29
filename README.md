@@ -56,4 +56,9 @@ Bu bağımsız bir hayran çalışmasıdır. Oyunun yapımcıları veya yayınc�
 
 Burada oyun dosyası, mevcut çeviri metinleri, oyuncu sesleri, ses taklitleri veya model dosyaları yok. Sen de kendi yazdıklarınla katıl, yeter. İleride bir araç yayımlarsak oyun verilerini kullanıcının kendi kopyasından, kendi bilgisayarında okumasını planlıyoruz.
 
-Henüz bir lisans seçilmedi. Kodun ve katkıların hangi koşullarda paylaşılacağı ilk teknik sürümden önce netleştirilecek.
+## Lisans
+
+- **Metinler ve belgeler** [CC BY 4.0](https://github.com/cagdarts/monkey-island-tr-voice-localization/blob/main/LICENSE) ile paylaşılıyor. Kaynak gösterip değişiklikleri belirterek kullanabilir, uyarlayabilirsin.
+- **Kod** eklendiğinde [MIT](https://github.com/cagdarts/monkey-island-tr-voice-localization/blob/main/LICENSE-CODE) ile paylaşılacak. Şu an depoda kod yok.
+
+Bu lisanslar yalnızca projeye ve katkı verenlere ait özgün metin ile kodu kapsar. Oyuna, karakterlerine, mevcut çevirilere veya oyuncu seslerine dair hiçbir hak vermez. Gönüllü ses kayıtları da bu lisansların dışında, onların izinlerini ayrıca konuşacağız.

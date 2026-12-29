@@ -62,4 +62,6 @@ Yanlışlıkla eklenirse kaldırırız, dert etme.
 
 Yazılımla ilgileniyorsan önerini oyun dosyası gerektirmeyen bir testle anlat. Paylaştığın günlüklerden kişisel klasör yollarını çıkar.
 
+Buraya eklediğin metinleri [CC BY 4.0](https://github.com/cagdarts/monkey-island-tr-voice-localization/blob/main/LICENSE), kodu ise [MIT](https://github.com/cagdarts/monkey-island-tr-voice-localization/blob/main/LICENSE-CODE) ile paylaşmayı kabul etmiş olursun. Yazdıkların senin olmaya devam eder. Başkaları da kaynak göstererek kullanabilir.
+
 Sesinle katılmak istersen şimdilik kayıt göndermene gerek yok. Önce [hangi izinleri ayrı ayrı soracağımızı](https://github.com/cagdarts/monkey-island-tr-voice-localization/issues/5) netleştiriyoruz. Kayda verilen izin, yapay zekâ eğitimi veya ses sentezi için de verilmiş sayılmaz.
