@@ -58,7 +58,7 @@ Projeyi ve katkı verenleri korumak için şunları buraya yüklemiyor, bağlant
 - Ses kayıtları, ses taklitleri ve ses modelleri
 - Kendine veya başkasına ait kişisel bilgiler
 
-Yanlışlıkla eklenirse kaldırırız, dert etme.
+README'deki kısa örnek video, projeyi tanıtmak için eklediğimiz tek istisna. Yanlışlıkla bir şey eklenirse kaldırırız, dert etme.
 
 Yazılımla ilgileniyorsan önerini oyun dosyası gerektirmeyen bir testle anlat. Paylaştığın günlüklerden kişisel klasör yollarını çıkar.
 

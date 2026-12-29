@@ -9,12 +9,20 @@ Bu proje, bu oyunu bir gün Türkçe seslerle oynama hayaliyle başladı. Yerel 
 Üç şeye özen gösteriyoruz.
 
 - **Espri Türkçede de çalışsın.** Sözcükleri aktarmak yetmiyor. Şakanın zamanı ve karakterin niyeti de korunmalı.
-- **Emeğe saygı gösterelim.** Oyunun, çevirilerin ve seslerin sahipleri var. İzin gerektiren malzemeyi burada paylaşmıyoruz.
+- **Emeğe saygı gösterelim.** Oyunun, çevirilerin ve seslerin sahipleri var. Kısa bir örnek video dışında oyundan içerik paylaşmıyoruz.
 - **Ne yaptığımızı açıkça söyleyelim.** Neyin denendiğini, neyin eksik kaldığını ve nerede yapay zekâ kullanıldığını yazıyoruz.
 
 **Durum · Yerel, oynanabilir prototip.** Açılış filmi ve ilk bölümdeki ambar sekansı için bir deneme hazırlandı. Denemedeki Türkçe sesler oyuncu kaydı değil, yapay zekâyla üretildi. Henüz indirilebilir yama, ses paketi veya herkese açık kurulum aracı yok. Bu ilk paylaşım, çalışmayı anlatıyor ve katkı verecek kişiler için küçük görevler öneriyor.
 
 [Katkı rehberi](CONTRIBUTING.md) · [Yol haritası](ROADMAP.md) · [Açık konular](https://github.com/cagdarts/monkey-island-tr-voice-localization/issues)
+
+## Örnek çalışma
+
+▶️ **[28 saniyelik örnek videoyu indir ve izle](https://github.com/cagdarts/monkey-island-tr-voice-localization/raw/ornek-video/monkey-island-turkce-ornek.mp4)** (MP4, 2 MB)
+
+Guybrush ve Wally'den dört replik, önce İngilizce orijinali, sonra Türkçesi. Bu bir ara sonuç, bitmiş bir dublaj değil. Türkçe sesler yapay zekâyla üretildi, oyuncular Türkçe kayıt yapmadı. Sahneler karşılaştırma için düzenlendi.
+
+Hangisi daha iyi oturmuş, hangisi kulağını tırmalıyor? [Konulara](https://github.com/cagdarts/monkey-island-tr-voice-localization/issues) yaz, birlikte iyileştirelim.
 
 ## Neler denendi?
 
@@ -31,7 +39,7 @@ Konuşma paketlerindeki 8.076 kaydın 595’i için Türkçe ses hazırlandı **
 
 1. **Bağlamı buluyoruz.** Kimin, kime, hangi eylemden sonra konuştuğunu ve esprinin nerede olduğunu belirliyoruz.
 2. **Türkçeyi sesli düşünüyoruz.** Altyazı ile oyuncunun söyleyeceği metni ayrı ele alıyoruz. Gerekirse cümleyi kısaltıyor, vurgu ve duraksamaları işaretliyoruz.
-3. **Adayları karşılaştırıyoruz.** Yerel prototipteki sesleri VoxCPM2 adlı yapay zekâ modeliyle ürettik. Karakterlere yaklaşmak için birçok replikte oyundaki sesleri referans aldık. Bu sesleri burada paylaşmıyoruz. Topluluk çalışmasında açıkça izin verilmiş seslerle ilerlemeyi hedefliyoruz. Ara sahnelerde konuşmayı müzikten ayırmak için Kim Vocal 2 kullandık.
+3. **Adayları karşılaştırıyoruz.** Yerel prototipteki sesleri VoxCPM2 adlı yapay zekâ modeliyle ürettik. Karakterlere yaklaşmak için birçok replikte oyundaki sesleri referans aldık. Örnek videodaki dört replik dışında bu sesleri burada paylaşmıyoruz. Topluluk çalışmasında açıkça izin verilmiş seslerle ilerlemeyi hedefliyoruz. Ara sahnelerde konuşmayı müzikten ayırmak için Kim Vocal 2 kullandık.
 4. **Süreyi ve sesi denetliyoruz.** Replik sahneye sığıyor mu, ses patlıyor mu, gereksiz boşluk var mı diye bakıyoruz. Sorunlu okumaları yeniden ele alıyoruz.
 5. **Oyunda sınıyoruz.** macOS’te ScummVM ile ayrı bir oyun kopyası ve ayrı kayıt klasörü kullanılıyor. Özgün ağız hareketi verisi korunuyor.
 
@@ -54,11 +62,11 @@ Tek bir cümle yazman bile yeter. Oyuna, yazılım bilgisine veya bir ses modeli
 
 Bu bağımsız bir hayran çalışmasıdır. Oyunun yapımcıları veya yayıncısıyla resmî bir bağlantısı yoktur. Oyunun adı, karakterleri ve içeriği hak sahiplerine aittir. Mevcut Türkçe altyazı çalışması için Zeragorn’a teşekkürler.
 
-Burada oyun dosyası, mevcut çeviri metinleri, oyuncu sesleri, ses taklitleri veya model dosyaları yok. Sen de kendi yazdıklarınla katıl, yeter. İleride bir araç yayımlarsak oyun verilerini kullanıcının kendi kopyasından, kendi bilgisayarında okumasını planlıyoruz.
+Örnek video dışında burada oyun dosyası, mevcut çeviri metinleri, oyuncu sesleri, ses taklitleri veya model dosyaları yok. Sen de kendi yazdıklarınla katıl, yeter. İleride bir araç yayımlarsak oyun verilerini kullanıcının kendi kopyasından, kendi bilgisayarında okumasını planlıyoruz.
 
 ## Lisans
 
 - **Metinler ve belgeler** [CC BY 4.0](https://github.com/cagdarts/monkey-island-tr-voice-localization/blob/main/LICENSE) ile paylaşılıyor. Kaynak gösterip değişiklikleri belirterek kullanabilir, uyarlayabilirsin.
 - **Kod** eklendiğinde [MIT](https://github.com/cagdarts/monkey-island-tr-voice-localization/blob/main/LICENSE-CODE) ile paylaşılacak. Şu an depoda kod yok.
 
-Bu lisanslar yalnızca projeye ve katkı verenlere ait özgün metin ile kodu kapsar. Oyuna, karakterlerine, mevcut çevirilere veya oyuncu seslerine dair hiçbir hak vermez. Gönüllü ses kayıtları da bu lisansların dışında, onların izinlerini ayrıca konuşacağız.
+Bu lisanslar yalnızca projeye ve katkı verenlere ait özgün metin ile kodu kapsar. Oyuna, karakterlerine, mevcut çevirilere veya oyuncu seslerine dair hiçbir hak vermez. Örnek video ve gönüllü ses kayıtları da bu lisansların dışında. Gönüllü seslerin izinlerini ayrıca konuşacağız.
