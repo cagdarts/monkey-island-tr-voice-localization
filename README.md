@@ -18,7 +18,9 @@ Bu proje, bu oyunu bir gün Türkçe seslerle oynama hayaliyle başladı. Yerel 
 
 ## Örnek çalışma
 
-▶️ **[28 saniyelik örnek videoyu indir ve izle](https://github.com/cagdarts/monkey-island-tr-voice-localization/raw/ornek-video/monkey-island-turkce-ornek.mp4)** (MP4, 2 MB)
+https://github.com/user-attachments/assets/74cf341a-63be-4feb-8468-b2fec57bec1e
+
+Video görünmüyorsa [buradan indirebilirsin](https://github.com/cagdarts/monkey-island-tr-voice-localization/raw/ornek-video/monkey-island-turkce-ornek.mp4) (28 saniye, 2 MB).
 
 Guybrush ve Wally'den dört replik, önce İngilizce orijinali, sonra Türkçesi. Bu bir ara sonuç, bitmiş bir dublaj değil. Türkçe sesler yapay zekâyla üretildi, oyuncular Türkçe kayıt yapmadı. Sahneler karşılaştırma için düzenlendi.
 
