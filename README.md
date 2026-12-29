@@ -21,9 +21,9 @@ Bu proje, bu oyunu bir gün Türkçe seslerle oynama hayaliyle başladı. Yerel 
 | Alan | Yerel prototipteki sonuç |
 | --- | --- |
 | Envanter | İki konuşma paketinde 8.076 benzersiz kayıt saptandı. Ara sahneler ayrıca değerlendiriliyor. |
-| Açılış | 31 konuşma bloğu 54 Türkçe ses parçasıyla hazırlandı. Üç sözsüz tepki korundu. Film ayrı bir test motorunda baştan sona oynatıldı ve 54 parçanın tamamı ses çıkışında bulundu. |
+| Açılış | 31 konuşma bloğu 54 Türkçe ses parçasıyla hazırlandı. Üç sözsüz tepki korundu. Film ayrı bir test ortamında baştan sona oynatıldı ve 54 parçanın hepsinin çaldığı doğrulandı. |
 | Ambar ve bağlantılı sahneler | 595 benzersiz oyun repliği ve geminin batış sahnesinde 5 konuşma parçası Türkçeleştirildi. 27 tepki ve efekt özgün hâliyle bırakıldı. |
-| Oyun içi deneme | Normal ve Mega-Monkey zorluklarında ambara girişteki beş Türkçe replik oyun motorunun ses çıkışında doğrulandı. |
+| Oyun içi deneme | Ambara girişteki beş Türkçe repliğin hem normal hem zor modda oyun motorunda çaldığı doğrulandı. |
 
 Konuşma paketlerindeki 8.076 kaydın 595’i için Türkçe ses hazırlandı **(yaklaşık %7,4)**. Bu oran yalnızca benzersiz kayıtları sayıyor. Ara sahneler, oynama süresi, çeviri emeği ve dinleme testleri ayrı izleniyor. İki diskte de bulunan kayıtlar bir kez sayıldı.
 
@@ -31,27 +31,29 @@ Konuşma paketlerindeki 8.076 kaydın 595’i için Türkçe ses hazırlandı **
 
 1. **Bağlamı buluyoruz.** Kimin, kime, hangi eylemden sonra konuştuğunu ve esprinin nerede olduğunu belirliyoruz.
 2. **Türkçeyi sesli düşünüyoruz.** Altyazı ile oyuncunun söyleyeceği metni ayrı ele alıyoruz. Gerekirse cümleyi kısaltıyor, vurgu ve duraksamaları işaretliyoruz.
-3. **Adayları karşılaştırıyoruz.** Yerel deneylerde VoxCPM2 ile sentetik sesler ve oyundan alınan ses referansları denendi. Ara sahnelerde konuşmayı müzik ve efektlerden ayırmak için Kim Vocal 2 kullanıldı.
-4. **Süreyi ve sesi denetliyoruz.** Örnek sayısı, ses seviyesi, kırpılma, boşluklar ve dosya biçimi kontrol ediliyor. Sorunlu okumalar yeniden ele alınıyor.
+3. **Adayları karşılaştırıyoruz.** Yerel prototipteki sesleri VoxCPM2 adlı yapay zekâ modeliyle ürettik. Karakterlere yaklaşmak için birçok replikte oyundaki sesleri referans aldık. Bu sesleri burada paylaşmıyoruz. Topluluk çalışmasında açıkça izin verilmiş seslerle ilerlemeyi hedefliyoruz. Ara sahnelerde konuşmayı müzikten ayırmak için Kim Vocal 2 kullandık.
+4. **Süreyi ve sesi denetliyoruz.** Replik sahneye sığıyor mu, ses patlıyor mu, gereksiz boşluk var mı diye bakıyoruz. Sorunlu okumaları yeniden ele alıyoruz.
 5. **Oyunda sınıyoruz.** macOS’te ScummVM ile ayrı bir oyun kopyası ve ayrı kayıt klasörü kullanılıyor. Özgün ağız hareketi verisi korunuyor.
 
-Ambar denemesindeki 600 Türkçe sesin uzunluğu hedef örnek sayısıyla eşleşiyor. Bir cümle yine de mekanik duyulabilir, bir hece yutulabilir veya bir espri yanlış yerde bitebilir. Bütün konuşma dalları oynanmadı. Türkçeye özel ağız hareketleri üretilmedi. En çok desteğe ihtiyaç duyduğumuz alanlardan biri bu ayrıntıları dinleyerek değerlendirmek.
+Ambar denemesindeki 600 Türkçe sesin süresi hedeflenen süreyle aynı. Bir cümle yine de mekanik duyulabilir, bir hece yutulabilir veya bir espri yanlış yerde bitebilir. Bütün konuşma dalları oynanmadı. Türkçeye özel ağız hareketleri üretilmedi. En çok desteğe ihtiyaç duyduğumuz alanlardan biri bu ayrıntıları dinleyerek değerlendirmek.
 
 ## Nasıl katkı verebilirim?
 
-| İlgi alanın | İlk katkı önerisi |
-| --- | --- |
-| Çeviri ve mizah | Kendi yazdığın kısa bir espriyi iki farklı sürede söylenebilecek biçimde uyarla. |
-| Seslendirme ve yönetmenlik | Aynı özgün cümle için alaycı ve tedirgin iki okuma yönergesi hazırla. |
-| Oyun testi | Bir konuşma dalını tekrarlanabilir biçimde sınamak için kontrol listesi öner. |
-| Ses mühendisliği ve yazılım | Yapay test sinyalleriyle kesilmiş hece veya uzun sessizlik örneğini nasıl yakalayacağını göster. |
+Tek bir cümle yazman bile yeter. Oyuna, yazılım bilgisine veya bir ses modeline ihtiyacın yok.
 
-Başlamak için oyuna veya bir ses modeline ihtiyacın yok. [Açık konulardan](https://github.com/cagdarts/monkey-island-tr-voice-localization/issues) birini seçip altına yazabilirsin. Katkını metinle anlatman yeterli. Hangisinin sana uyduğundan emin değilsen neyle ilgilendiğini anlatan [yeni bir konu](https://github.com/cagdarts/monkey-island-tr-voice-localization/issues/new) aç.
+| Neyle ilgileniyorsun? | Şöyle başlayabilirsin |
+| --- | --- |
+| Çeviri ve mizah | Kendi yazdığın kısa bir espriyi iki farklı uzunlukta söyle. |
+| Seslendirme ve yönetmenlik | Bir cümlenin alaycı ve tedirgin hâlinin nasıl okunacağını tarif et. |
+| Oyun testi | Bir konuşmayı sınarken nelere bakacağını listele. |
+| Ses ve yazılım | Yutulmuş bir heceyi veya uzun bir sessizliği nasıl yakalayacağını anlat. |
+
+[Açık konulardan](https://github.com/cagdarts/monkey-island-tr-voice-localization/issues) hoşuna gidenin altına yaz. Kararsızsan neyle ilgilendiğini anlatan [yeni bir konu](https://github.com/cagdarts/monkey-island-tr-voice-localization/issues/new) aç, birlikte bakalım.
 
 ## Paylaşım sınırları
 
 Bu bağımsız bir hayran çalışmasıdır. Oyunun yapımcıları veya yayıncısıyla resmî bir bağlantısı yoktur. Oyunun adı, karakterleri ve içeriği hak sahiplerine aittir. Mevcut Türkçe altyazı çalışması için Zeragorn’a teşekkürler.
 
-Bu paylaşım oyun verilerini, mevcut çeviri metinlerini, oyuncu seslerini, ses taklitlerini veya model dosyalarını içermiyor. Bunları hata bildirimlerine de eklemeyin. Topluluk çalışmasında özgün örnekler ve açıkça izin verilmiş seslerle ilerlemeyi hedefliyoruz. İleride bir araç yayımlanırsa oyun verilerini kullanıcının kendi kopyasından yerel olarak okuması planlanıyor.
+Burada oyun dosyası, mevcut çeviri metinleri, oyuncu sesleri, ses taklitleri veya model dosyaları yok. Sen de kendi yazdıklarınla katıl, yeter. İleride bir araç yayımlarsak oyun verilerini kullanıcının kendi kopyasından, kendi bilgisayarında okumasını planlıyoruz.
 
 Henüz bir lisans seçilmedi. Kodun ve katkıların hangi koşullarda paylaşılacağı ilk teknik sürümden önce netleştirilecek.

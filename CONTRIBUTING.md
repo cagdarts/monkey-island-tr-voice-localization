@@ -2,16 +2,19 @@
 
 [Proje özeti](README.md) · [Yol haritası](ROADMAP.md) · [Açık konular](https://github.com/cagdarts/monkey-island-tr-voice-localization/issues)
 
-İlk katkını küçük tut. Tek bir şaka, bir dinleme ölçütü veya üç adımlık bir test yeterli. İlk aşamada belgeler ve yöntem önerileri üzerinde çalışıyoruz. Özel prototipe erişim gerektiren işler ayrıca işaretlenecek.
+Hoş geldin. Tek bir şaka, bir okuma önerisi veya üç adımlık bir test güzel bir başlangıç. Kusursuz olması gerekmiyor, birlikte geliştiririz.
 
-## Bir görev üstlenmek
+## Nasıl başlarım?
 
-1. [Açık konulardan](https://github.com/cagdarts/monkey-island-tr-voice-localization/issues) birini seç ve altına yaz. Aklındaki iş listede yoksa **Katkı önerisi** başlığıyla yeni konu aç.
-2. Ne hazırlayacağını ve nasıl kontrol edileceğini birkaç cümleyle anlat. Başkasının aynı işi yapıp yapmadığını kontrol et.
-3. İlk örneği konudaki yorumda paylaş. Belge değişikliği yapıyorsan tek bir işi kapsayan küçük bir değişiklik isteği (PR) aç. Neyi değiştirdiğini ve nasıl kontrol ettiğini belirt.
-4. Bir başka katkıcıdan bağımsız değerlendirme iste. Görüş ayrılığında iki seçeneği de sahnenin amacı ve süre sınırı üzerinden tartış.
+1. [Açık konulardan](https://github.com/cagdarts/monkey-island-tr-voice-localization/issues) hoşuna giden birini seç. Aklındaki iş listede yoksa **Katkı önerisi** başlığıyla yeni konu aç.
+2. Ne yapmak istediğini bir iki cümleyle yaz. Konunun tamamını üstlenmen gerekmiyor.
+3. İlk örneğini aynı yere yorum olarak ekle. Gerisini orada konuşuruz.
 
-GitHub'a alışkın değilsen PR açman gerekmiyor. Konunun altına yazdığın metin de katkıdır. Belgeye başkası aktarırsa adın değişiklik notunda anılır.
+Hepsi bu. GitHub'a alışkın değilsen PR açman da gerekmiyor. Yazdığını belgeye başkası aktarırsa adın değişiklik notunda anılır.
+
+Belgeyi kendin değiştirmek istersen tek bir işi kapsayan küçük bir PR aç ve neyi neden değiştirdiğini yaz. Mümkünse bir başka katkıcı da baksın. Görüş ayrılığında sahneye en iyi uyan seçeneği birlikte ararız.
+
+Şimdilik belgeler ve yöntem önerileri üzerinde çalışıyoruz. Yerel prototipe erişim gerektiren işleri ayrıca belirteceğiz.
 
 ## Kararlar ve iletişim
 
@@ -34,7 +37,7 @@ Aşağıdaki cümle bu rehber için yazıldı. İki okuma da aynı sözcükleri 
 
 ## Dinleme ve oyun testi
 
-İzinli bir test örneği varsa aşağıdaki başlıkları ayrı ayrı değerlendir. Her birine **uygun**, **yeniden dinle** veya **düzeltilmeli** yaz. Emin olmadığın yerde bunu belirt. Tek bir ortalama puan gerekmiyor.
+Şu an paylaşılan bir ses örneği yok. İzinli örnekler hazır olduğunda aşağıdaki sorular dinlerken yol gösterebilir. Her birine **uygun**, **yeniden dinle** veya **düzeltilmeli** yazman yeterli. Emin değilsen onu da yaz.
 
 - **Anlam** — Türkçede espriyi veya ipucunu anladın mı?
 - **Diksiyon** — Başta ya da sonda kesilen hece, fazladan sözcük veya yanlış telaffuz var mı?
@@ -42,13 +45,21 @@ Aşağıdaki cümle bu rehber için yazıldı. İki okuma da aynı sözcükleri 
 - **Zamanlama** — Tepki doğru anda mı geliyor? Son sözcük sonraki konuşmayla çakışıyor mu?
 - **Ses** — Patlama, metalik tını, ani seviye değişimi veya arkada başka bir konuşma duyuluyor mu?
 
-Oyun testinde sürümü, zorluğu, sahneyi, eylemi ve sonucu yaz. Sorun tekrar ediyorsa hangi adımda yaşandığını belirt. Varsa yalnızca kayıt kodunu ve yaklaşık saniyeyi ekle. Görmediğin bir sahneyi test edilmiş olarak işaretleme.
+Oyun testinde hangi sürümde, hangi zorlukta ve hangi sahnede ne yaptığını, sonra ne olduğunu yaz. Biliyorsan kayıt kodunu ve yaklaşık saniyeyi ekle. Yalnızca gerçekten gördüğün sahneleri test edilmiş say.
 
-## Herkese açık katkılarda
+## Neleri paylaşabilirim?
 
-Bu sınırlara uymayan dosyalar ve bağlantılar kaldırılır. Bir şeyin paylaşılıp paylaşılamayacağından emin değilsen yüklemeden önce konu açıp sor.
+Kendi yazdığın her örneği, fikri ve notu rahatça paylaşabilirsin. Emin olmadığın bir şey varsa yüklemeden önce sor, birlikte bakarız.
 
-- Kendi yazdığın örnekleri ve paylaşma iznin olan malzemeyi kullan. İlk aşamada ses kaydı göndermene gerek yok.
-- Oyun dosyası, oyun görüntüsü, replik dökümü, üçüncü taraf çevirisi, model, ses profili, taklit ses, kayıtlı oyun veya kişisel bilgi yükleme. Dış bağlantılarda da aynı sınırları gözet.
-- Bir araç öneriyorsan oyun verisi gerektirmeyen bir test ve beklenen sonucu tarif et. Kişisel klasör yollarını ve günlüklerdeki özel bilgileri çıkar.
-- Gönüllü seslendirmede kayıt, düzenleme, model eğitimi, ses sentezi ve dağıtım izinlerini ayrı ele al. Birine verilen izni diğerleri için varsayma.
+Projeyi ve katkı verenleri korumak için şunları buraya yüklemiyor, bağlantısını da vermiyoruz.
+
+- Oyundan alınan dosyalar, görüntüler, replikler ve kayıtlı oyunlar
+- Başkalarının çevirileri
+- Ses kayıtları, ses taklitleri ve ses modelleri
+- Kendine veya başkasına ait kişisel bilgiler
+
+Yanlışlıkla eklenirse kaldırırız, dert etme.
+
+Yazılımla ilgileniyorsan önerini oyun dosyası gerektirmeyen bir testle anlat. Paylaştığın günlüklerden kişisel klasör yollarını çıkar.
+
+Sesinle katılmak istersen şimdilik kayıt göndermene gerek yok. Önce [hangi izinleri ayrı ayrı soracağımızı](https://github.com/cagdarts/monkey-island-tr-voice-localization/issues/5) netleştiriyoruz. Kayda verilen izin, yapay zekâ eğitimi veya ses sentezi için de verilmiş sayılmaz.
